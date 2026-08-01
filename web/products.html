@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สินค้าทั้งหมด - 6906022510199shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="image/logo.jpg" alt="Logo" class="logo">
+            <h1>6906022510199shop</h1>
+            <p>จำหน่ายเสื้อผ้า กระเป๋า และรองเท้าแฟชั่น</p>
+        </div>
+        
+        <div class="top-menu">
+            <a href="index.html">หน้าแรก</a>
+            <a href="products.html">สินค้าทั้งหมด</a>
+            <a href="cart.html">ตะกร้าสินค้า</a>
+            <a href="confirm.html">ยืนยันการสั่งซื้อ</a>
+        </div>
+        
+        <div class="side-menu">
+            <h3>หมวดหมู่สินค้า</h3>
+            <ul>
+                <li><a href="products.html#tshirt">1. กันพลา</a></li>
+                <li><a href="products.html#pants">2. โมเดลรถแข่ง</a></li>
+                <li><a href="products.html#jacket">3. อุปกรณ์เครื่องมือ</a></li>
+                <li><a href="products.html#shoes">4. การ์ด</a></li>
+                <li><a href="products.html#shoes">5. โมเดลทหาร</a></li>
+            </ul>
+        </div>
+        
+        <div class="content">
+            
+<h2>สินค้าทั้งหมด</h2>
+
+<!-- หมวด 1 -->
+<div class="category-section" id="gundam">
+    <h2>1.  กันพลา</h2>
+    <div class="product-card">
+        <img src="image\gunpla-1.jpg" alt="gunpla-1">
+        <h4>HG gquxx red gundam</h4>
+        <p class="price">250 บาท</p>
+        <a href="product-detail-1.html" class="btn">ดูรายละเอียด</a>
+        <button onclick="addToCart('G01', 'HG gquxx red gundam', 250)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\gunpla-2.jpg" alt="gunpla-2">
+        <h4>HG XI gundam</h4>
+        <p class="price">1999 บาท</p>
+        <button onclick="addToCart('G02', 'HG XI gundam', 1999)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\gunpla-3.jpg" alt="gunpla-3">
+        <h4>mg aegis gundam</h4>
+        <p class="price">2200 บาท</p>
+        <button onclick="addToCart('G03', 'mg aegis gundam', 2200)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+</div>
+
+<!-- หมวด 2 -->
+<div class="category-section" id="tool">
+    <h2>2. อุปกรณ์เครื่องมือ</h2>
+    <div class="product-card">
+        <img src="image\tool-1.jpg" alt="tool-1">
+        <h4>คีมตัดพลาสติกโมเดล godhand</h4>
+        <p class="price">990 บาท</p>
+        <button onclick="addToCart('T01', 'คีมตัดพลาสติกโมเดล godhand', 990)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\tool-2.jpg" alt="tool-2">
+        <h4>แหนบสำหรับติดสติกเกอร์</h4>
+        <p class="price">150 บาท</p>
+        <button onclick="addToCart('T02', 'แหนบสำหรับติดสติกเกอร์', 150)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\tool-3.jpg" alt="tool-3">
+        <h4>หมึกตัดเส้น tamiya สีเทาเข้ม</h4>
+        <p class="price">390 บาท</p>
+        <button onclick="addToCart('T03', 'หมึกตัดเส้น tamiya สีเทาเข้ม', 390)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+</div>
+
+<!-- หมวด 3 -->
+<div class="category-section" id="tamiya">
+    <h2>3. โมเดลรถแข่ง</h2>
+    <div class="product-card">
+        <img src="image\tamiya-1.jpg" alt="tamiya-1">
+        <h4>เtamiya CBR1000RR-R</h4>
+        <p class="price">1390 บาท</p>
+        <button onclick="addToCart('TA01', 'CBR1000RR-R', 1390)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\tamiya-2.jpg" alt="tamiya-2">
+        <h4>tamiya nissan GT-R</h4>
+        <p class="price">1,250 บาท</p>
+        <button onclick="addToCart('TA02', 'tamiya nissan GT-R', 1250)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\tamiya-3.jpg" alt="tamiya-3">
+        <h4>tamiya mazda rx7</h4>
+        <p class="price">1,250 บาท</p>
+        <button onclick="addToCart('TA03', 'tamiya mazda rx7',1250)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+</div>
+
+<!-- หมวด 4 -->
+<div class="category-section" id="card">
+    <h2>4. การ์ด</h2>
+    <div class="product-card">
+        <img src="image\D-TD01.png" alt="D-TD01">
+        <h4>D trial Deck 01</h4>
+        <p class="price">99 บาท</p>
+        <button onclick="addToCart('D01', 'D trial Deck 01', 99)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\D-TD02.png" alt="D-TD02">
+        <h4>D trial Deck 02</h4>
+        <p class="price">99 บาท</p>
+        <button onclick="addToCart('D02', 'D trial Deck 02', 99)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\D-TD03.png" alt="D-TD03">
+        <h4>D trial Deck 03</h4>
+        <p class="price">99 บาท</p>
+        <button onclick="addToCart('D03', 'D trial Deck 03', 99)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+</div>
+
+<!-- หมวด 5 -->
+<div class="category-section" id="military">
+    <h2>5. โมเดลทหาร</h2>
+    <div class="product-card">
+        <img src="image\Mil-1.jpg" alt="Mil-1">
+        <h4>Tamiya leopard2a7v</h4>
+        <p class="price">690 บาท</p>
+        <button onclick="addToCart('M01', 'กระเป๋าเป้สะพายหลัง', 690)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\Mil-2.jpg" alt="Mil-2">
+        <h4>tamiya M1A2 abrams</h4>
+        <p class="price">1,590 บาท</p>
+        <button onclick="addToCart('M02', 'กระเป๋าถือผู้หญิง', 1590)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+    <div class="product-card">
+        <img src="image\Mil-3.png" alt="Mil-3">
+        <h4>tamiya challenger 1(Mk3)</h4>
+        <p class="price">450 บาท</p>
+        <button onclick="addToCart('M03', 'กระเป๋าสะพายข้าง', 450)" class="btn btn-success">เพิ่มลงตะกร้า</button>
+    </div>
+</div>
+
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2026 6906022510199shop.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
